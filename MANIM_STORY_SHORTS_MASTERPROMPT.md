@@ -3,7 +3,7 @@
 
 > **Verwendungszweck:** Diesen gesamten Prompt in ChatGPT, Claude Code oder einen anderen KI-Coding-Agenten kopieren. Am besten in einem Arbeitsverzeichnis verwenden, auf das der Agent Dateien schreiben und Terminalbefehle ausführen darf.
 >
-> **Standardprofil für dieses Projekt:** 2D-Cartoon · Geschichte/Storytelling · Python + Manim CE · Windows 11 · 70 Sekunden · Hochformat 9:16 · 1080 × 1920 · 30 FPS · MP4.
+> **Standardprofil für dieses Projekt:** 2D-Cartoon · Geschichte/Storytelling · Python + Manim CE · Windows 10 · 70 Sekunden · Hochformat 9:16 · 1080 × 1920 · 30 FPS · MP4.
 >
 > **Wichtig:** Dieser Prompt übernimmt allgemeine Produktionsprinzipien aus professionellen animierten Kurzvideos, entwickelt aber eine eigene Manim-Umsetzung. Er verlangt keine Kopie fremder Geschichten, Figuren, Bilder, Einstellungen oder Quellcodes.
 
