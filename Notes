@@ -1,0 +1,32 @@
+These are Notes For Future Updates
+
+
+
+Plan for ai 
+0 of 10 complete
+
+    Verify environment: Python, Manim, FFmpeg, Node/TTS SDK; install missing
+    Story package: SCRIPT.md, STORYBOARD.md, SHOT_LIST.md, SOURCES.md, timeline.py (exact 2100 frames)
+    Project skeleton: project_config.py, manim.cfg, requirements.txt, folder structure
+    Animation modules: characters, character_animation, environments, backgrounds, props, camera, effects, lighting, color_grading, scenes, main
+    Pillow assets: sky gradients, vignette, ground texture
+    Preview render + visual frame QA + fixes (iterate)
+    Audio: voiceover (TTS), music, SFX, mix, MIX_REPORT
+    Final render 1080x1920@30fps, exact 2100 frames, mux audio, ffprobe validation
+    Preview exact 2100 frames,render Mistakes New,
+    Reports: QA_REPORT.md, VISUAL_REVIEW.md, contact sheet, README.md
+    Windows batch files (setup/render_preview/render_final) + package ZIP + deliver to download
+
+
+    
+    Environment Verification: Verify Python, Manim, FFmpeg, Node.js and TTS SDK; install or configure missing dependencies.
+    Story Package: Create SCRIPT.md, STORYBOARD.md, SHOT_LIST.md, SOURCES.md and timeline.py (exactly 2,100 frames).
+    Project Architecture: Set up project_config.py, manim.cfg, requirements.txt and the complete project folder structure.
+    Animation Modules: Implement modular components for characters, character animation, environments, backgrounds, props, camera, effects, lighting, color grading, scenes and main orchestration.
+    Visual Assets (Pillow): Generate sky gradients, vignette effects, ground textures and other required visual assets.
+    Preview Rendering & Visual QA: Render preview sequences, inspect individual frames, identify visual inconsistencies and iterate until all issues are resolved.
+    Audio Production: Generate voiceover using TTS, integrate background music and sound effects, create the final audio mix and document it in MIX_REPORT.md.
+    Final Rendering: Render at 1080×1920 resolution and 30 FPS, ensuring exactly 2,100 frames; synchronize and mux audio into the final video.
+    Technical Validation: Verify frame count, duration, resolution, frame rate, audio synchronization and encoding using FFprobe. Render and inspect the exact 2,100-frame output and correct any newly discovered rendering mistakes.
+    Documentation & QA Reports: Generate QA_REPORT.md, VISUAL_REVIEW.md, a contact sheet and a comprehensive README.md.
+    Packaging & Delivery: Create Windows batch files (setup.bat, render_preview.bat, render_final.bat), package the complete project into a ZIP archive and prepare the final deliverable for download.
