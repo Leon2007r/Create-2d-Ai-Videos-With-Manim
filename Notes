@@ -30,3 +30,7 @@ Plan for ai
     Technical Validation: Verify frame count, duration, resolution, frame rate, audio synchronization and encoding using FFprobe. Render and inspect the exact 2,100-frame output and correct any newly discovered rendering mistakes.
     Documentation & QA Reports: Generate QA_REPORT.md, VISUAL_REVIEW.md, a contact sheet and a comprehensive README.md.
     Packaging & Delivery: Create Windows batch files (setup.bat, render_preview.bat, render_final.bat), package the complete project into a ZIP archive and prepare the final deliverable for download.
+
+
+    For optimizing
+    https://support.claude.com/en/articles/9797557-usage-limit-best-practices
