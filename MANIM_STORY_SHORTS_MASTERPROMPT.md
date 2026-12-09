@@ -48,7 +48,7 @@ AUSGABE: MP4, H.264, AAC-Audio, sofern Audio vorhanden ist
 AUDIO: optionale Erzählstimme, eigens komponierte oder lizenzierte Musik, passende Soundeffekte
 UNTERTITEL: standardmäßig keine eingeblendeten Untertitel
 EINBLENDUNGEN: keine unnötigen Titelkarten, Logos, Wasserzeichen oder Abspannfolien
-BETRIEBSSYSTEM: Windows 11
+BETRIEBSSYSTEM: Windows 10
 PROGRAMMIERERFAHRUNG DES NUTZERS: Anfänger
 ```
 
