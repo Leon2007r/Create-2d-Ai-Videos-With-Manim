@@ -2,6 +2,11 @@ These are Notes For Future Updates
 
 
 
+
+
+    Ai Render for 70 Sec - Final render running (~35 min at full res). , Note: Free Plan Used
+
+
 Plan for ai 
 0 of 10 complete
 
@@ -54,12 +59,16 @@ Plan for ai
     FFmpeg
     https://www.ffmpeg.org/
 
+    Voice
+    https://piper.ttstool.com/    Commercial use Only 
+
+    Tool used: edge-tts (Microsoft Edge's free neural text-to-speech) Much more natural than the earlier robotic espeak version.  Commands:Bash# Install (one-time) pip install edge-tts  # Generate MP3 with a good documentary-style voice + slower rate edge-tts --voice "en-US-ChristopherNeural" --rate="-10%" --text "Hello." --write-media hello.mp3  # Convert to WAV ffmpeg -y -i hello.mp3 -ar 44100 -ac 1 hello.wav Useful voices for this style: en-US-ChristopherNeural → Reliable, authoritative (good default) en-US-GuyNeural → More passionate/news style en-GB-ThomasNeural → Classic British documentary feel en-US-EricNeural → Rational, measured  Adjustments you can try later: --rate="-15%" or " -20%" → slower, more deliberate --pitch="-5Hz" → slightly deeper Change the text to full sentences for better prosody
 
 
 
     Prompt Level 
     Level 1 – Simple 2D animation                - Small Tokens
-    Level 2 – Professional YouTube animation     -Medium Tokens 
+    Level 2 – Professional YouTube animation     -Medium Tokens         (Automaticly Selected if user doesent say anything)
     Level 3 – High-quality cinematic animation   -Big Tokens
     Level 4 – Studio-quality 2D animation        -no More Tokens
     
