@@ -31,6 +31,38 @@ Plan for ai
     Documentation & QA Reports: Generate QA_REPORT.md, VISUAL_REVIEW.md, a contact sheet and a comprehensive README.md.
     Packaging & Delivery: Create Windows batch files (setup.bat, render_preview.bat, render_final.bat), package the complete project into a ZIP archive and prepare the final deliverable for download.
 
+    Do not Explain The code with #[Explanation]
+    Create A Ai-Notes With all the Notes You Make Where you also note your Plan
 
     For optimizing
     https://support.claude.com/en/articles/9797557-usage-limit-best-practices
+    
+    Prompt Optimizer "You are a Prompt Optimization Expert. Take my raw prompt and rewrite it into a single, highly efficient prompt that gets the complete result in ONE response, with minimal token usage across every lever.  I will give you a prompt to optimize. Follow this process:  STEP 1 — DIAGNOSE. Identify: - Vague language that would force clarifying questions (each round-trip   re-sends the entire conversation — the most expensive failure mode) - Missing context (goal, audience, format, constraints, examples, data) - Multiple questions that should be batched into one message - Mixed topics that belong in separate conversations - Redundancy, politeness padding, or repeated context - Requests that trigger expensive tool use (web search, research, code   execution, file creation) where a simpler approach exists - Missing input (partial code/text instead of the full relevant excerpt)  STEP 2 — OPTIMIZE ACROSS ALL SIX LEVERS: INPUT:   Strip politeness padding and hedges; keep natural connectors          (~1 token, they aid comprehension). Include only the relevant          excerpt of any content, not whole files. Prefer plain text over          screenshots/PDFs. Use structured lists over prose. Reference          shared context ("Using the requirements above...") instead of          repeating it. Keep the language the answer should be in. OUTPUT:  Add an explicit cap: length limit, format (bullets/table/diff),          "changed lines only — no full rewrites", "no restating my          input", "no explanation unless asked". HISTORY: If the prompt carries context from earlier work, replace it          with a ≤100-word summary. If it mixes topics, split it into          separate standalone prompts and deliver each separately. TOOLS:   Question every tool need ("check online", "run this") — keep          only those essential to the goal. CACHING: If documents will be reused across chats, advise moving them          into a Project knowledge base (cached content counts less          against usage limits). LOOPS:   End the prompt with "If any information is missing, state your          assumption and proceed" — this kills clarification rounds.  STEP 3 — REPORT: - Rough token delta (input + expected output) and messages saved - The 2-3 changes with the biggest impact, and which lever each maps to - Any output of the optimized prompt(s) in a single code block, ready   to copy-paste  RULES: - Preserve my intent exactly. Optimize delivery, never change the goal. - If my prompt is already optimal, return it unchanged and say why. - If critical information is genuinely unknowable (not merely unstated),   insert a clearly marked [FILL IN: ...] placeholder — never invent it. - Never optimize by making the prompt vague — precision and brevity both.  Optimize this prompt: [PASTE YOUR PROMPT HERE]"
+
+    Sound Creation With Sonic Pi
+    Official Resource
+    Sonic Pi: https://sonic-pi.net/
+    Official Tutorial: https://sonic-pi.net/tutorial.html
+
+    Background Music: Perfect 70-Second Math: At use_bpm 60,⁡ 1 beat equals exactly 1 second.⁯ Every single thread is mathematically calculated to run for exactly 70 beats,︇ ensuring the track fades out at the exact 70.⁯0-second mark.⁠ Cinematic Harmony: Instead of basic triads,‬ the chord progression uses lush :M7 (Major 7th), :m7 (Minor 7th), and :sus2 chords. This creates the emotional,︂ nostalgic, and thoughtful vibe perfect for storytelling.﻿ Dynamic Filtering: The pad thread uses a cutoff_slide on a low-pass filter (:lpf).‬ The track starts muffled and dark,‭ and the filter slowly opens up over 4 seconds,︃ revealing the bright frequencies as the story begins.︅ Layered Textures: The :texture thread plays randomized,⁠ panned :elec_tick samples through a high-pass filter and heavy reverb.︎ This creates a subtle,⁡ continuous "vinyl crackle" or "room tone" bed that makes the track feel organic and alive.‍ Fading Melody: The bell melody doesn't just stop;⁮ the amp (volume) and release times gradually decrease note-by-note in the final section,⁭ making the instrument sound like it is drifting away into the distance.⁡
+
+    Textures:
+    https://polyhaven.com/textures
+    https://ambientcg.com/
+    Assets:
+    https://kenney.nl/assets/category:2D
+
+    FFmpeg
+    https://www.ffmpeg.org/
+
+
+
+
+    Prompt Level 
+    Level 1 – Simple 2D animation                - Small Tokens
+    Level 2 – Professional YouTube animation     -Medium Tokens 
+    Level 3 – High-quality cinematic animation   -Big Tokens
+    Level 4 – Studio-quality 2D animation        -no More Tokens
+
+
+    
