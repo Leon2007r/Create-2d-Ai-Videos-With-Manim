@@ -1,4 +1,4 @@
-# ERRORS AND SOLUTIONS — Run Logbook
+# ERRORS AND SOLUTIONS — Run Logbook — Z.ai
 
 **Project:** "The Bridge That Clapped" — Level-3, 2D animated short (MP4)
 **Target output:** 1080x1920 (9:16 vertical), 30 fps, exactly 2100 frames = 70.0 s
